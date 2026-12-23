@@ -1,0 +1,125 @@
+:root{
+    --dark-color: rgb(183, 25, 25);
+    --main-color: rgb(223, 221, 221);
+    --text-color: rgb(0, 0, 0);
+    --card-color: rgb(188, 188, 188);
+}
+body{
+    margin: 0px;
+    padding: 0px;
+}
+@media (min-width: 576px){
+    .all{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "header"
+            "main"
+            "footer";
+    }
+}
+@media (min-width: 768px) {
+    .all{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas: 
+            "header header"
+            "main main"
+            "footer footer";
+    }
+    
+}
+.header{grid-area: header;}
+.main{grid-area: main;}
+.footer{grid-area: footer;}
+
+.header{
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+    height: 50px;
+    background-color: var(--dark-color);
+}
+.logo{
+    font-size: 30px;
+    color: var(--main-color);
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+}
+.nav1{
+    text-decoration: none;
+    color: var(--main-color);
+}
+.nav2{
+    text-decoration: none;
+    color: var(--text-color);
+}
+.main{
+    display: grid;
+    grid-template-columns: 1fr;
+    background-color: var(--main-color);
+}
+.movietext{
+    width: 500px;
+    color: var(--text-color);
+    margin-left: 50px;
+    color: var(--dark-color);
+}
+.movietext h1{
+    font-size: 200px;
+    color: var(--text-color);
+}
+.book{
+    width: 150px;
+    height: 35px;
+    background-color: var(--dark-color);
+    border-radius: 10px;
+}
+.book a{
+    text-decoration: none;
+    color: var(--main-color);
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    background-color: var(--dark-color);
+    gap: 50px;
+    margin-top: 50px;
+    padding: 20px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--card-color);
+    height: 600px;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 30px;
+}
+.img{
+    width: 300px;
+    height: 350px;
+    background-color: var(--dark-color);
+}
+img{
+    width: 300px;
+    height: 350px;
+}
+.cardtext{
+    display: flex;
+    flex-direction: column;
+    color: var(--text-color);
+    height: 100px;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    color: var(--main-color);
+    background-color: var(--dark-color);
+}
