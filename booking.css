@@ -1,0 +1,132 @@
+:root{
+    --dark-color: rgb(183, 25, 25);
+    --main-color: rgb(223, 221, 221);
+    --text-color: rgb(0, 0, 0);
+    --card-color: rgb(188, 188, 188);
+}
+body{
+    margin: 0px;
+    padding: 0px;
+}
+@media (min-width: 576px){
+    .all{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "header"
+            "main"
+            "footer";
+    }
+}
+@media (min-width: 768px) {
+    .all{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas: 
+            "header header"
+            "main main"
+            "footer footer";
+    }
+    
+}
+.header{grid-area: header;}
+.main{grid-area: main;}
+.footer{grid-area: footer;}
+
+.header{
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+    height: 50px;
+    background-color: var(--dark-color);
+}
+.logo{
+    font-size: 30px;
+    color: var(--main-color);
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+}
+.nav1{
+    text-decoration: none;
+    color: var(--main-color);
+}
+.nav2{
+    text-decoration: none;
+    color: var(--text-color);
+}
+.main{
+    display: grid;
+    grid-template-columns: 1fr;
+    background-color: var(--main-color);
+    height: 700px;
+}
+.forma{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0;
+    animation: 0.5s fadeUp forwards;
+}
+@keyframes fadeUp {
+    from{opacity: 0; transform: translateY(-10px);}
+    to{opacity: 1; transform: translateY(0px);}
+}
+.card{
+    background-color: var(--card-color);
+    border-radius: 10px;
+    width: 400px;
+    /* height: 300px; */
+    padding: 20px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.part{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input{
+    width: 300px;
+    height: 25px;
+    border-radius: 10px;
+}
+input:user-invalid{
+    border:2px red solid;
+}
+select{
+    width: 300px;
+    height: 25px;
+    border-radius: 10px;
+}
+select:user-invalid{
+    border:2px red solid;
+}
+textarea{
+    width: 380px;
+    height: 50px;
+}
+textarea:user-invalid{
+    border: 2px red solid;
+}
+.otp{
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: var(--dark-color);
+    color: var(--main-color);
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    color: var(--main-color);
+    background-color: var(--dark-color);
+}

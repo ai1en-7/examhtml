@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contacts.css">
+    <title>Cinema</title>
+</head>
+<body>
+    <div class="all">
+        <header class="header">
+            <div class="logo">Cinema</div>
+            <nav class="nav">
+                <a href="index.html" class="nav2">Главная</a>
+                <a href="contacts.html" class="nav1">Контакты</a>
+                <a href="booking.html" class="nav2">Забронировать</a>
+            </nav>
+        </header>
+        <main class="main">
+            <section class="forma">
+                <h1>Есть вопросы? Можете связаться</h1>
+                <div class="card">
+                    <form method="post">
+                        <div class="part">
+                            <label for="name">Имя:</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="part">
+                            <label for="phone">Телефон:</label>
+                            <input type="tel" id="phone" placeholder="+7 775 674 29 77" required>
+                        </div>
+                        <div class="part">
+                            <label for="message">Сообщение:</label>
+                            <textarea id="mes" placeholder="Сообщение.." required></textarea>
+                        </div>
+                        <button class="otp">Отправить</button>
+                    </form>
+                </div>
+            </section>
+            
+        </main>
+        <footer class="footer">
+            <p>@2026.cinema</p>
+        </footer>
+    </div>
+</body>
+</html>
